@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-092204-1941-TangSquareRootLowerBoundForErdosSzekeresProducts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "daab39836abe8d37b0ebdf613112cdf3db618174047eaf5b8f6c60ad8cf6a450",
+      "source": {
+        "revision": "641cab8763410d6c15caed027c69c6e808d5443d",
+        "path": "README.md",
+        "sha256": "cf47bb7a484e89b44008fa06f87b7c1cbde0bd2f833e1a8a9aaf0967b577d094",
+        "authors": [
+          "Quanyu Tang"
+        ],
+        "locator": "arXiv:2509.14182v2, Theorem 1.2 (p. 2) and its proof in Section 3 (p. 6)",
+        "prior_credit": "Quanyu Tang proves Theorem 1.2 in Section 3 of his preprint. The argument combines his coefficient estimate in Theorem 3.2 with the O’Hara–Rodriguez unit-circle norm inequality. Erdős and Szekeres posed the original estimation problem in 1959."
+      },
+      "reading": {
+        "en": {
+          "statement": "For an allowed exponent tuple, let its maximum modulus on the complex unit circle be $M(a_1,\\ldots,a_n)$. Let $f(n)$ be the infimum of these maxima over all allowed tuples. In symbols,\n\n$$\nM(a_1,\\ldots,a_n)=\\max_{\\substack{z\\in\\mathbb{C}\\\\ |z|=1}}\n\\left|\\prod_{i=1}^{n}(1-z^{a_i})\\right|,\n$$\n\n$$\nf(n)=\\inf_{1\\le a_1\\le\\cdots\\le a_n} M(a_1,\\ldots,a_n).\n$$\n\nFor every positive integer $n$,\n\n$$\nf(n)\\ge 2\\sqrt{n}.\n$$",
+          "title": "Tang’s square-root lower bound for Erdős–Szekeres products",
+          "value": "This statement records Tang’s uniform lower bound with the exact factor of two multiplying the square root. It applies to every positive length and permits repeated positive exponents."
+        },
+        "zh": {
+          "statement": "对每个允许的指数列，记对应乘积在复单位圆上的最大模为 $M(a_1,\\ldots,a_n)$。记所有允许的指数列所对应的最大模的下确界为 $f(n)$。具体地，\n\n$$\nM(a_1,\\ldots,a_n)=\\max_{\\substack{z\\in\\mathbb{C}\\\\ |z|=1}}\n\\left|\\prod_{i=1}^{n}(1-z^{a_i})\\right|,\n$$\n\n$$\nf(n)=\\inf_{1\\le a_1\\le\\cdots\\le a_n} M(a_1,\\ldots,a_n).\n$$\n\n对每个正整数 $n$，都有\n\n$$\nf(n)\\ge 2\\sqrt{n}.\n$$",
+          "title": "Quanyu Tang关于埃尔德什–塞凯赖什乘积的平方根下界",
+          "value": "此命题精确记录Quanyu Tang给出的统一下界，系数二乘在平方根之外。该下界适用于每个正整数长度，并允许正整数指数重复。"
+        }
+      }
+    }
+  }
 }
